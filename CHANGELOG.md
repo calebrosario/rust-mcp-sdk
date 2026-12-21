@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Relicensed from MIT to MITNC-1.0 (MIT + NO CLAUDE License)
+
 ## [0.2.0] - 2026-08-09
 
 ### Added
