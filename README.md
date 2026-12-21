@@ -5,7 +5,7 @@
 **The fastest way to build MCP servers. One binary. Zero runtime. Lightning fast.**
 
 [![CI](https://github.com/calebrosario/rust-mcp-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/calebrosario/rust-mcp-sdk/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.75+-orange.svg)](https://www.rust-lang.org)
 [![Protocol](https://img.shields.io/badge/MCP-2024--11--05-blue.svg)](https://modelcontextprotocol.io)
 [![Tests](https://img.shields.io/badge/tests-300-brightgreen.svg)](#test-coverage)
@@ -545,7 +545,7 @@ Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for build instruct
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).
 
 ---
 

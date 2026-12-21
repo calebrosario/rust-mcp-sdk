@@ -138,4 +138,4 @@ See [issues](https://github.com/calebrosario/rust-mcp-sdk/issues) for the full r
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License.
+By contributing, you agree that your contributions will be licensed under the MITNC-1.0 License (MIT + NO CLAUDE). See [LICENSE](LICENSE).
